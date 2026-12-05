@@ -1,6 +1,6 @@
 {
-  "version": "5.4.1",
-  "notice": "🚀新增功能：🎙️ 文本编辑框新增「语音输入」：现在可以直接按住右侧新增的麦克风按钮说话，松开即可自动将语音转换为文字追加到光标处（仅转文字，不触发翻译），输入更高效！",
+  "version": "5.5.1",
+  "notice": "🚀新增功能：本次更新全面升级了图文识别与「文本阅读模式」、对齐了本地降级播报音量及全链路录音稳定性，并新增主屏快捷笔记本、弹窗语音输入与短屏呼吸高光，多处修复与加固，推荐立即体验！",
   "download_url": "4yoRtAjwZecNS6pA7thYYdoITVtve6yKsov6MqK/Dcd/rDkTgdo4QKZaBY+YKdBM2DB4XcUIzLOvyMIOAMeDTm5++N+zMb14EHS8TCEsUO8=",
   "nodes": [
     {
