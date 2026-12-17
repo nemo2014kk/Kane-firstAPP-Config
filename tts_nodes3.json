@@ -1,6 +1,6 @@
 {
-  "version": "5.5.1",
-  "notice": "🚀新增功能：本次更新全面升级了图文识别与「文本阅读模式」、对齐了本地降级播报音量及全链路录音稳定性，并新增主屏快捷笔记本、弹窗语音输入与短屏呼吸高光，多处修复与加固，推荐立即体验！",
+  "version": "5.5.2",
+  "notice": "🚀新增功能：本次更新重点重构了隐私合规启动与新手防呆引导，并全面升级了支持滑动不弹键盘、极细进度条、自由拖拽调高与字号记忆的长文记事编辑器及全屏防误退浏览体验。",
   "download_url": "4yoRtAjwZecNS6pA7thYYdoITVtve6yKsov6MqK/Dcd/rDkTgdo4QKZaBY+YKdBM2DB4XcUIzLOvyMIOAMeDTm5++N+zMb14EHS8TCEsUO8=",
   "nodes": [
     {
